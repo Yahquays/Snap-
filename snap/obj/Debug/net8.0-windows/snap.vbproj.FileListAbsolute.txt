@@ -1,0 +1,17 @@
+C:\Users\yusuf\source\repos\snap\snap\bin\Debug\net8.0-windows\snap.exe
+C:\Users\yusuf\source\repos\snap\snap\bin\Debug\net8.0-windows\snap.deps.json
+C:\Users\yusuf\source\repos\snap\snap\bin\Debug\net8.0-windows\snap.runtimeconfig.json
+C:\Users\yusuf\source\repos\snap\snap\bin\Debug\net8.0-windows\snap.dll
+C:\Users\yusuf\source\repos\snap\snap\bin\Debug\net8.0-windows\snap.pdb
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.Form1.resources
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.vbproj.GenerateResource.cache
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.AssemblyInfoInputs.cache
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.AssemblyInfo.vb
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.vbproj.CoreCompileInputs.cache
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.dll
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\refint\snap.dll
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.pdb
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.genruntimeconfig.cache
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\ref\snap.dll
+C:\Users\yusuf\source\repos\snap\snap\obj\Debug\net8.0-windows\snap.Form2.resources
